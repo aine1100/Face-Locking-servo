@@ -1,0 +1,5 @@
+.venv
+models/embedder_arcface.onnx
+data/*
+config.bat
+node_modules
